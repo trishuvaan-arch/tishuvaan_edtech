@@ -1,0 +1,146 @@
+Build a complete responsive website (mobile + web) for an edtech platform named “Trishuvaan EdTech”.
+
+🔥 FEATURES TO IMPLEMENT
+
+Login system (email + password)
+
+Role-based access:
+
+Admin
+
+Student
+
+After login redirect:
+
+Admin → /admin/dashboard
+
+Student → /student/dashboard
+
+The brand name Trishuvaan EdTech must appear in:
+
+Login page heading
+
+Sidebar header
+
+Dashboard header
+
+Website title
+
+🧑‍💼 ADMIN PANEL PAGES
+
+Dashboard
+
+Stats: total students, total classes, total jobs/notices
+
+Create User Page
+
+Fields: name, email, password, course, role (student/admin)
+
+Schedule Class Page
+
+title, course, startTime, endTime, Google Meet link
+
+Create Job / Notice Page
+
+title, description, course (optional)
+
+Data Tables
+
+Users list
+
+Upcoming classes list
+
+Job/notice posts list
+
+🎓 STUDENT PANEL PAGES
+
+Dashboard (welcome greeting + next class)
+
+Upcoming classes list
+
+Join Google Meet button (opens meetLink)
+
+Job / notice list
+
+🎨 UI & DESIGN REQUIREMENTS
+
+Use the branding name Trishuvaan EdTech
+
+Mobile + Tablet + Desktop fully responsive
+
+Sidebar on desktop
+
+Bottom navigation on mobile
+
+Modern professional education theme
+
+Gradient buttons, hover animations, rounded cards
+
+Light & dark mode switch
+
+Icons (HeroIcons)
+
+🧩 TECH STACK (MANDATORY)
+
+React + Tailwind CSS
+
+React Router
+
+Axios
+
+Context API for auth
+
+LocalStorage for tokens
+
+Protected Routes (block unauthorized access)
+
+🔗 API ENDPOINTS (INTEGRATE WITH BACKEND)
+
+Login → POST /api/auth/login
+
+Create user → POST /api/admin/create-user
+
+Schedule class → POST /api/admin/schedule-class
+
+Create job → POST /api/admin/create-job
+
+Get admin dashboard → GET /api/admin/dashboard
+
+Student classes → GET /api/student/classes
+
+Student jobs → GET /api/student/jobs
+
+Use Axios interceptor to automatically attach JWT token from localStorage to headers.
+
+📂 PROJECT FOLDER STRUCTURE (REQUIRED)
+src/
+  api.js
+  main.jsx
+  App.jsx
+  index.css
+  context/AuthContext.jsx
+  components/
+    Sidebar.jsx
+    Header.jsx
+    ProtectedRoute.jsx
+  pages/
+    Login.jsx
+    admin/
+      Dashboard.jsx
+      CreateUser.jsx
+      CreateClass.jsx
+      CreateJob.jsx
+    student/
+      Dashboard.jsx
+      Classes.jsx
+      Jobs.jsx
+
+📦 FINAL OUTPUT EXPECTED
+
+Fully functioning frontend for Trishuvaan EdTech
+
+All pages connected to backend APIs
+
+Authentication + role-based redirection working
+
+Fully responsive across mobile + web
